@@ -62,7 +62,7 @@ Your projects are kept in your user data folder, not in the unzipped folder, so 
 
 Download **Folio_Studio.html** from the [latest release](https://github.com/ToxicHost/Folio--Studio/releases/latest) and open it in Chrome or Edge. That's it: the whole app is in that one file and runs offline.
 
-This is the quickest way to try Folio, but it can't talk to Studio (see [Working with Studio](#working-with-studio)).
+This is the quickest way to try Folio, but it can't talk to Forge Studio (see [Working with Forge Studio](#working-with-forge-studio)).
 
 ---
 
@@ -150,12 +150,12 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 - Bleed is kept for print, or trimmed off on export.
 - **CBZ** for comics.
 
-### Working with Studio
+### Working with Forge Studio
 
-Folio can take pictures straight from **Studio**, the image-generation app. This works when Folio runs as the **Windows app** or from the **launcher zip**. It doesn't work from the single HTML file.
+Folio can take pictures straight from **Forge Studio**, the image-generation app. This works when Folio runs as the **Windows app** or from the **launcher zip**. It doesn't work from the single HTML file.
 
-- **Send to Folio**: in Studio's Gallery, choose pictures and send them. They appear in Folio's Images tab with a note like "3 pictures from Studio", ready to place. The files arrive exactly as Studio made them.
-- **Ask Studio for a picture**: right-click a frame, choose **Ask Studio for a picture…**, and say what to draw (and, if you like, what to leave out and a seed). The frame waits, and when Studio sends the picture back it goes straight into that frame, at the frame's shape. You can take a request back at any time.
+- **Send to Folio**: in Forge Studio's Gallery, choose pictures and send them. They appear in Folio's Images tab with a note like "3 pictures from Studio", ready to place. The files arrive exactly as Forge Studio made them.
+- **Ask Studio for a picture**: right-click a frame, choose **Ask Studio for a picture…**, and say what to draw (and, if you like, what to leave out and a seed). The frame waits, and when Forge Studio sends the picture back it goes straight into that frame, at the frame's shape. You can take a request back at any time.
 
 All of this happens on your own computer. Folio only listens to programs on the same machine, and web pages can't send it anything.
 
@@ -180,7 +180,7 @@ All of this happens on your own computer. Folio only listens to programs on the 
 - **The installer isn't signed**, so Windows warns about it once (More info, then Run anyway).
 - **Mac and Linux:** the launcher's start scripts for macOS and Linux are written but haven't been tested on those systems yet. There's no Mac or Linux app yet; use the launcher zip or the HTML file. Reports of how it goes are very welcome.
 - **The launcher uses port 52731**, because your browser keeps projects per address. If something else is using it, Folio takes the next free port and tells you that projects made on the usual one won't show up there.
-- **Ask Studio for a picture** needs a version of Studio that answers requests. The option only appears in Folio's right-click menu while Studio is open and listening.
+- **Ask Studio for a picture** needs a version of Forge Studio that answers requests. The option only appears in Folio's right-click menu while Forge Studio is open and listening.
 - **No automatic updates.** Folio never goes online to check. Download the new version when there is one; your projects carry over.
 - **Fonts cover the Latin alphabet only.** Cyrillic, Greek and Vietnamese text falls back to your computer's own fonts.
 - **PDFs hold your pages as high-resolution pictures**, not live text. For live text, export SVG.
