@@ -45,3 +45,6 @@ desktop.ini
 
 # The XenForo version of the user README: the owner keeps it for themselves, outside the repository
 /docs/release/xenforo-overview.txt
+
+# The files for a GitHub Release, copied here with clean names (uploaded by hand, never committed)
+/dist/release/

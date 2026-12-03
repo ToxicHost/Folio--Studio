@@ -2,7 +2,7 @@
 
 **A page studio for illustrated pages: character profiles, zines and magazines, posters and prints, comics and manga, and social posts.**
 
-[screenshot: Folio's editor with a zine cover open, the Pages panel on the left and the inspector on the right]
+![Folio's editor with a zine cover open: the Pages panel on the left, the inspector on the right](docs/images/editor-zine.png)
 
 You bring the art. Folio gives you the page around it: layouts, type, colour themes, frames, balloons, textures and effects, and exports that are ready to post or print.
 
@@ -31,7 +31,7 @@ There are three ways to run Folio. They are the same app; pick the one that suit
 
 ### 1. The Windows app (easiest on Windows)
 
-1. Download **Folio Setup 1.4.0.exe** [link].
+1. Download **Folio-Setup-1.4.0.exe** from the [latest release](https://github.com/ToxicHost/Folio--Studio/releases/latest).
 2. Double-click it. Windows will probably say **"Windows protected your PC"**. That's because the installer isn't signed with a paid certificate, not because anything is wrong. Click **More info**, then **Run anyway**.
 3. Choose where to install it (or keep the suggestion). You get a desktop shortcut and a Start menu entry.
 
@@ -41,7 +41,7 @@ Folio opens in its own window. To update later, run the new installer; your proj
 
 For people who already have **Python 3** (if you run Stable Diffusion tools, you almost certainly do).
 
-1. Download **Folio-1.4.zip** [link] and unzip it anywhere.
+1. Download **Folio-1.4.zip** from the [latest release](https://github.com/ToxicHost/Folio--Studio/releases/latest) and unzip it anywhere.
 2. Start it:
    - **Windows:** double-click `start-windows.bat`
    - **macOS:** double-click `start-macos.command` (the first time, if macOS refuses because it came from the internet: right-click it, choose **Open**, then **Open** again)
@@ -61,7 +61,7 @@ Your projects are kept in your user data folder, not in the unzipped folder, so 
 
 ### 3. The single HTML file
 
-Download **Folio_Studio.html** [link] and open it in Chrome or Edge. That's it: the whole app is in that one file and runs offline.
+Download **Folio_Studio.html** from the [latest release](https://github.com/ToxicHost/Folio--Studio/releases/latest) and open it in Chrome or Edge. That's it: the whole app is in that one file and runs offline.
 
 This is the quickest way to try Folio, but it can't talk to Studio (see [Working with Studio](#working-with-studio)).
 
@@ -69,7 +69,7 @@ This is the quickest way to try Folio, but it can't talk to Studio (see [Working
 
 ## Your first few minutes
 
-[screenshot: the start screen, with "What are you making?" cards and "Try a sample"]
+![The start screen: "What are you making?" and "Try a sample"](docs/images/start-screen.png)
 
 When Folio opens, the start screen asks **what you're making**. Double-click a card and you have a project with pages already laid out for it. Folio then opens the **Design tab**, where you choose the look.
 
@@ -131,7 +131,7 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 
 ### Comics
 
-[screenshot: a comic page with filled panels, speech balloons and a sound effect]
+![A comic page with its panels filled and lettered, and Insert → Comics open](docs/images/comic.png)
 
 - A **Comic or manga** start, and panel layouts (two of them on a slant).
 - **Panel grid**: say how many panels go in each row, and set the gutter and the margin. Drag the gap between two panels to resize both at once.
@@ -153,7 +153,7 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 
 ### Working with Studio
 
-Folio can take pictures straight from **Studio**, the image-generation app [link]. This works when Folio runs as the **Windows app** or from the **launcher zip**. It doesn't work from the single HTML file.
+Folio can take pictures straight from **Studio**, the image-generation app. This works when Folio runs as the **Windows app** or from the **launcher zip**. It doesn't work from the single HTML file.
 
 - **Send to Folio**: in Studio's Gallery, choose pictures and send them. They appear in Folio's Images tab with a note like "3 pictures from Studio", ready to place. The files arrive exactly as Studio made them.
 - **Ask Studio for a picture**: right-click a frame, choose **Ask Studio for a picture…**, and say what to draw (and, if you like, what to leave out and a seed). The frame waits, and when Studio sends the picture back it goes straight into that frame, at the frame's shape. You can take a request back at any time.
