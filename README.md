@@ -104,7 +104,7 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 ### Picture tools
 
 - The **Images tab** keeps every picture you bring into a project. Click one to place it on the page or into the selected frame, or drag it onto a frame. It shows small thumbnails, so it stays quick with lots of big pictures.
-- **Crop mode**: double-click a picture to move and zoom it inside its frame (the mouse wheel zooms).
+- **Crop mode**: double-click a picture to move and zoom it inside its frame (the mouse wheel zooms), or just hold **Ctrl** and drag the picture to slide it around.
 - A readout of each picture's resolution at print size, so you know it will print sharp.
 - Borders, mattes and rounded corners.
 - Filters: black and white, duotone in your theme's colours, brightness and contrast.
