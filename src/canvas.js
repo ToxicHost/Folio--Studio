@@ -59,7 +59,21 @@ function changed(o = {}) {
   if (!o.nosave) scheduleSave();
   if (!rafPending) { rafPending = true; requestAnimationFrame(flush); }
 }
-function selectionChanged() { closeQuickEditIfOther(); hideTip(); changed({ nosave: true, stage: 0, thumb: 0 }); }
+function selectionChanged() { closeQuickEditIfOther(); hideTip(); countFrameHint(); changed({ nosave: true, stage: 0, thumb: 0 }); }
+/* A hint on a selected picture: "Double-click or Ctrl+drag to move the picture in its frame". It shows the first few times a picture is
+   selected ('folio-frame-hint' counts them) and stops for good once you've moved a picture in its frame either way. Help → "Show the
+   tips again" brings it back. */
+const FRAME_HINT_TIMES = 6;
+let frameHintLast = null;
+const frameHintCount = () => +(lsGet('folio-frame-hint') || 0);
+function frameHintDone() { lsSet('folio-frame-hint', '99'); }
+function countFrameHint() {
+  const el = S.sel.length === 1 && elById(S.sel[0]);
+  if (!el || el.type !== 'image' || !el.asset) { frameHintLast = null; return; }   // (selecting it again later counts again)
+  if (el.id === frameHintLast) return;
+  frameHintLast = el.id;
+  const n = frameHintCount(); if (n < 99) lsSet('folio-frame-hint', String(n + 1));
+}
 function flush() {
   rafPending = false;
   const n = needs; needs = {};
@@ -269,6 +283,10 @@ function renderOverlay() {
         }
         if (g.tip) { const [x, y] = toWorld(el, g.tip[0], g.tip[1]); s += `<circle class="h hd" data-h="tail" cx="${x * z}" cy="${y * z}" r="6.5" style="cursor:crosshair;fill:var(--peach)"/>`; }
       }
+      if (el.type === 'image' && el.asset && !el.locked && !drag && frameHintCount() <= FRAME_HINT_TIMES) {
+        const b = aabb(el), t = 'Double-click or Ctrl+drag to move the picture in its frame', w = t.length * 6.1 + 20, cx = (b.x + b.w / 2) * z, y = (b.y + b.h) * z - 14;
+        if (b.w * z > 120) s += `<g pointer-events="none" class="frameHint"><rect x="${r2(cx - w / 2)}" y="${r2(y - 13)}" width="${r2(w)}" height="22" rx="11" fill="#2B272D" opacity=".9"/><text x="${r2(cx)}" y="${r2(y + 2)}" text-anchor="middle" fill="#fff" style="font:500 11px system-ui,sans-serif">${t}</text></g>`;
+      }
       if (!el.locked) {
         const top = toWorld(el, el.w / 2, 0), off = 26;
         const nx = Math.sin(el.rot * DEG), ny = -Math.cos(el.rot * DEG);
@@ -361,6 +379,10 @@ function onPointerDown(ev) {
     for (const n of document.elementsFromPoint(ev.clientX, ev.clientY)) { const d = n.closest && n.closest('#stage [data-id]'); if (d && !stack.includes(d.dataset.id)) stack.push(d.dataset.id); }
     const at = stack.indexOf(S.sel[0]);
     if (at >= 0) id = stack[(at + 1) % stack.length];
+  }
+  if (id && (ev.ctrlKey || ev.metaKey) && !ev.shiftKey) {   // Ctrl+drag a picture: slide it inside its frame (a Ctrl+click still adds to the selection)
+    const el = elById(id);
+    if (el && el.type === 'image' && el.asset && !el.locked) { ev.preventDefault(); startDrag({ kind: 'framepan', id, start: p, ox: +el.ox || 0, oy: +el.oy || 0, moved: false }); $('scroller').setPointerCapture(ev.pointerId); return; }
   }
   if (id) {
     ev.preventDefault();
@@ -530,6 +552,17 @@ function onPointerMove(ev) {
     marquee = drag.tool === 'line' ? null : [drag.start[0], drag.start[1], p[0], p[1]];
     if (drag.tool === 'line') { guides = []; renderOverlay(); const ov = $('overlay'); ov.insertAdjacentHTML('beforeend', `<line x1="${drag.start[0] * S.zoom}" y1="${drag.start[1] * S.zoom}" x2="${p[0] * S.zoom}" y2="${p[1] * S.zoom}" stroke="var(--select)" stroke-width="2"/>`); }
     else renderOverlay();
+  } else if (drag.kind === 'framepan') {
+    if (!drag.moved) {
+      if (Math.hypot(p[0] - drag.start[0], p[1] - drag.start[1]) * S.zoom < 3) return;   // not a drag yet: it may be a Ctrl+click
+      drag.moved = true; frameHintDone(); $('board').classList.add('panning');
+      if (!(S.sel.length === 1 && S.sel[0] === drag.id)) { S.sel = [drag.id]; selectionChanged(); }
+    }
+    ensurePushed();
+    const el = elById(drag.id);
+    const [lx, ly] = rotVec(p[0] - drag.start[0], p[1] - drag.start[1], -el.rot);
+    el.ox = r2(drag.ox + lx); el.oy = r2(drag.oy + ly);
+    changed({ thumb: 0, layers: 0, nosave: true });
   } else if (drag.kind === 'crop') {
     ensurePushed();
     const el = elById(drag.id);
@@ -600,6 +633,7 @@ function onPointerUp(ev) {
     renderOverlay(); return;
   }
   if (d.kind === 'marquee') { selectionChanged(); renderOverlay(); return; }
+  if (d.kind === 'framepan' && !d.moved) { S.sel = S.sel.includes(d.id) ? S.sel.filter(x => x !== d.id) : [...S.sel, d.id]; selectionChanged(); renderOverlay(); return; }   // a plain Ctrl+click
   if (d.kind === 'draw') { finishDraw(d); return; }
   changed({ all: false });
 }
@@ -679,7 +713,7 @@ function exitGroup() {
   S.sel = page().elements.some(e => e.id === id) ? [id] : [];
   hint(); closeQuickEdit(); changed({ nosave: true, thumb: 0 });
 }
-function enterCrop(id) { S.sel = [id]; S.crop = id; hint('Drag to reposition the image · scroll to zoom · Enter or Esc to finish'); showTip('crop'); changed({ nosave: true, thumb: 0 }); }
+function enterCrop(id) { frameHintDone(); S.sel = [id]; S.crop = id; hint('Drag to reposition the image · scroll to zoom · Enter or Esc to finish'); showTip('crop'); changed({ nosave: true, thumb: 0 }); }
 function exitCrop() { if (!S.crop) return; S.crop = null; hint(); hideTip(); changed({ nosave: true }); }
 function hint(t) { const e = $('hint'); e.textContent = t || ''; e.classList.toggle('hidden', !t); $('board').classList.toggle('cropping', !!S.crop); }
 

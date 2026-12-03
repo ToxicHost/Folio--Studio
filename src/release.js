@@ -20,6 +20,7 @@ const WHATS_NEW = [
     'Ask Studio for a picture: with Studio open, right-click a frame and say what to draw. The picture Studio makes goes straight into that frame (from the Windows app or the launcher).',
     'Folio as a Windows app, with its own window, Start menu entry and installer. Back up all projects (project menu) moves your work into it, or to another computer, in one file.',
     'Insert → Yours: save anything on a page as your own piece (right-click → Save as an Insert piece…), or drop PNG and SVG files in. They’re kept for every project and travel in kit files.',
+    'Move a picture inside its frame without crop mode: hold Ctrl and drag it. (Double-click still opens crop mode, with the mouse wheel to zoom.)',
     'Try another layout (page settings): your words and pictures move into each layout the same size, one after another. Ctrl+Z goes back to your page.',
   ] },
   { version: '1.3', date: 'October 2026', title: 'Flip, and balloons you can reshape', items: [

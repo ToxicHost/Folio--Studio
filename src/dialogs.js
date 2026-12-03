@@ -409,7 +409,7 @@ function helpDialog() {
   const body = h('div', { class: 'kbd-grid' },
     h('h4', {}, 'Tools'), ...k('Select', 'V'), ...k('Text', 'T'), ...k('Image', 'I'), ...k('Rectangle', 'R'), ...k('Ellipse', 'O'), ...k('Line', 'L'), ...k('Preview as exported', 'P'),
     h('h4', {}, 'Editing'), ...k('Undo / redo', 'Ctrl+Z / Ctrl+Shift+Z'), ...k('Copy, cut, paste', 'Ctrl+C / Ctrl+X / Ctrl+V'), ...k('Duplicate', 'Ctrl+D'), ...k('Delete', 'Del'), ...k('Select all', 'Ctrl+A'),
-    ...k('Nudge 1 px / 10 px', 'Arrows / Shift+Arrows'), ...k('Forward / backward', 'Ctrl+] / Ctrl+['), ...k('Front / back', 'Ctrl+Shift+] / Ctrl+Shift+['), ...k('Group / ungroup', 'Ctrl+G / Ctrl+Shift+G'), ...k('Clip to the layer below, or release', 'Ctrl+Alt+G / Alt+click in Layers'), ...k('Edit text or crop image', 'Double-click / Enter'),
+    ...k('Nudge 1 px / 10 px', 'Arrows / Shift+Arrows'), ...k('Forward / backward', 'Ctrl+] / Ctrl+['), ...k('Front / back', 'Ctrl+Shift+] / Ctrl+Shift+['), ...k('Group / ungroup', 'Ctrl+G / Ctrl+Shift+G'), ...k('Clip to the layer below, or release', 'Ctrl+Alt+G / Alt+click in Layers'), ...k('Edit text or crop image', 'Double-click / Enter'), ...k('Move a picture inside its frame', 'Ctrl+drag'),
     h('h4', {}, 'Canvas'), ...k('Zoom', 'Ctrl+scroll / Ctrl+= / Ctrl+-'), ...k('Fit page / 100%', 'Ctrl+0 / Ctrl+1'), ...k('Pan', 'Space+drag / middle-drag'), ...k('Previous / next page', 'PgUp / PgDn'),
     ...k('Select the layer underneath', 'Alt+click'), ...k('Skip snapping while dragging', 'Hold Alt'), ...k('Constrain move / rotate in 15°', 'Shift'), ...k('Stretch an image without keeping its shape', 'Shift+corner'));
   return modal({ title: 'Keyboard shortcuts', body, actions: [{ label: 'Done', primary: true }] });

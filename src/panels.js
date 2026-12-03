@@ -775,5 +775,5 @@ function showTip(id) {
   hideTip();
   $('board').append(h('div', { id: 'tip', role: 'status', 'data-tip': id }, h('span', {}, TIPS[id]), h('button', { class: 'btn', type: 'button', onclick: hideTip }, 'Got it')));
 }
-function resetTips() { tipsSeen = new Set(); lsSet('folio-tips', '[]'); hideTip(); toast('The tips will show again as you go'); }
+function resetTips() { tipsSeen = new Set(); lsSet('folio-tips', '[]'); lsSet('folio-frame-hint', '0'); hideTip(); toast('The tips will show again as you go'); }
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); }
