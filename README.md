@@ -19,7 +19,6 @@ It works like the layout tools you may already know. Pages, layers, groups, guid
 - **Posters and prints**: one big page built around your art.
 - **Comics and manga**: panel pages, balloons, captions and sound effects.
 - **Social posts**: portrait (1080 × 1350), square and story sizes.
-- **The PEACH Summertime kit**: 13 character-profile pages with their own theme, illustrations and fonts, ready to make your own.
 
 Or start from a blank page and build it your way.
 
@@ -83,7 +82,7 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 
 ### Pages and layouts
 
-- Ready-made layouts in packs: Features & articles, Covers, Character profiles, Posters & prints, Social posts, Comic pages and PEACH Summertime. Every layout follows your theme's colours and fonts.
+- Ready-made layouts in packs: Features & articles, Covers, Character profiles, Posters & prints, Social posts and Comic pages. Every layout follows your theme's colours and fonts.
 - **Try another layout** (in the page settings): your words and pictures move into each layout of the same size, one after another. One Ctrl+Z takes you back to your page.
 - **Save any page as a layout** of your own, and share it with a friend as a file.
 - **Master pages**: put page numbers, running heads and borders on one page and use it under all the others.
@@ -95,7 +94,7 @@ Help → **Take the tour** walks you round the screen, and Help → **Keyboard s
 
 ### Looks: themes and fonts
 
-- Ten built-in themes: Studio, Pop, Riso Print, Mono Ink, Midnight Neon, Deep Forest, Coastal Paper, Citrus Modern, Night Garden and PEACH Summertime. Switch themes and every page follows.
+- Built-in themes such as Studio, Pop, Riso Print, Mono Ink, Midnight Neon, Deep Forest, Coastal Paper, Citrus Modern and Night Garden. Switch themes and every page follows.
 - **Make your own theme**, customize a built-in one, or **make one from your art**: Folio picks a palette out of a picture.
 - Share themes with friends as files.
 - **Fonts come built in**, so a theme looks the same on every computer: Anton, Archivo Black, Bangers, Comic Neue, DM Serif Display, EB Garamond, Inter, Lato, Noto Serif Display, Playfair Display, Space Grotesk, Purisa and Z003.

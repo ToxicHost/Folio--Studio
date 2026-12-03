@@ -22,6 +22,6 @@ python build/build.py        # src/ → dist/Folio_Studio.html
 python build/run_tests.py    # rebuilds, runs every suite, exits non-zero on any FAIL or console error
 ```
 
-`dist/Folio_Studio.html` is the edition that gets shared. On a machine that has the owner's private `private/peach/` folder, the build also makes `dist/Folio_Studio_PEACH.html` with that kit in it, and the tests run on both (`--edition public` runs only the shared one). Everyone else only ever gets the shared edition.
+`dist/Folio_Studio.html` is the edition that gets shared. On a machine that has the private build files in `private/`, the build also makes a private copy, and the tests run on both (`--edition public` runs only the shared one). Everyone else only ever gets the shared edition.
 
 Use `python3` instead of `python` on macOS and Linux. Screenshots from the tests land in your system temp folder under `folio-tests/`.
