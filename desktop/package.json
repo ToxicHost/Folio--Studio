@@ -1,0 +1,13 @@
+{
+  "name": "folio-desktop",
+  "private": true,
+  "description": "Folio page studio as a desktop app (Electron). Built by build/build_desktop.py.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
+  }
+}

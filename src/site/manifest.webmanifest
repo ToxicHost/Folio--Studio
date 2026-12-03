@@ -1,0 +1,23 @@
+{
+  "name": "Folio page studio",
+  "short_name": "Folio",
+  "description": "A local-first page studio for illustrated editorial pages: character profiles, zines, posters and social posts. Nothing is uploaded.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2B272D",
+  "theme_color": "#2B272D",
+  "categories": ["graphics", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "file_handlers": [
+    { "action": "./", "accept": { "application/json": [".json"] } }
+  ],
+  "launch_handler": { "client_mode": "focus-existing" }
+}

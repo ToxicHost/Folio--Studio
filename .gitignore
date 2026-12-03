@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node (nothing uses it yet; keeps a future toolchain out of the repo)
+node_modules/
+
+# Test output. The suites write screenshots and exports to your system temp
+# folder (set FOLIO_TEST_OUT to change that); these cover pointing it inside the repo.
+build/_out/
+test-output/
+
+# The original PEACH kit HTML. build/t5.py uses it when you have it locally,
+# but it isn't ours to redistribute.
+build/fixtures/PEACH_Page_Editor.html
+
+# The desktop app's build: the page and icon build/build_desktop.py copies in, and the installers it makes
+/desktop/app/
+/desktop/icon.png
+/dist/desktop/
+
+# Working notes that stay on this computer: the instructions and plan for Claude Code, and private build settings (in /private/)
+/CLAUDE.md
+/PROJECT_PLAN.md
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# The hosted site, built by build/build_site.py (CI publishes it)
+/site/
+
+# The PEACH kit: its 13 pages, character text and the SVG masters they came from. Never published or shared;
+# build/build.py uses it (when present) to make the private edition dist/Folio_Studio_PEACH.html.
+/private/
+/dist/Folio_Studio_PEACH.html
+/dist/*.zip
+
+# Loose zips and unpacked copies of the launcher in the repo root (the owner's own copies, not part of the project)
+/*.zip
+/Folio-*/
+
+# The XenForo version of the user README: the owner keeps it for themselves, outside the repository
+/docs/release/xenforo-overview.txt

@@ -1,0 +1,244 @@
+{
+ "note": "Fonts bundled into Folio; see build/fetch_fonts.py. Licence: SIL Open Font License 1.1 (licences/), except Purisa (GPL 2 with a font exception) and Z003 (AGPL 3 with a font exception), added by hand for the PEACH look (\"manual\": true; the owner chose to bundle them).",
+ "fonts": [
+  {
+   "family": "Anton",
+   "file": "anton-normal-400.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3Kz-C8.woff2",
+   "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b",
+   "licence": "anton-OFL.txt"
+  },
+  {
+   "family": "Archivo Black",
+   "file": "archivo-black-normal-400.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/archivoblack/v23/HTxqL289NzCGg4MzN6KJ7eW6CYyF_g.woff2",
+   "sha256": "25f33e61cf995abd6be62931cf03bf427286259177b43618cc410ee0157cfd30",
+   "licence": "archivoblack-OFL.txt"
+  },
+  {
+   "family": "Playfair Display",
+   "file": "playfair-display-italic-400-900.woff2",
+   "style": "italic",
+   "weight": "400 900",
+   "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFkD-vYSZviVYUb_rj3ij__anPXDTnogkk7.woff2",
+   "sha256": "54af24bd0f911f0fd7399d5445ea2023ff501d6a69f2d728f1213072f977ab14",
+   "licence": "playfairdisplay-OFL.txt"
+  },
+  {
+   "family": "Playfair Display",
+   "file": "playfair-display-normal-400-900.woff2",
+   "style": "normal",
+   "weight": "400 900",
+   "source": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+   "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2",
+   "licence": "playfairdisplay-OFL.txt"
+  },
+  {
+   "family": "DM Serif Display",
+   "file": "dm-serif-display-italic-400.woff2",
+   "style": "italic",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFhOHM81r4j6k0gjAW3mujVU2B2G_VB0PD2.woff2",
+   "sha256": "ed8b291611e32fa2d2900488dd48fc95faf0957b2ef7ddf1527e8d21dd9cf2df",
+   "licence": "dmserifdisplay-OFL.txt"
+  },
+  {
+   "family": "DM Serif Display",
+   "file": "dm-serif-display-normal-400.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFnOHM81r4j6k0gjAW3mujVU2B2G_Bx0g.woff2",
+   "sha256": "fdf61e20fd2c0108e0ea28da4daca0035205b4b7fc031a3974b865b704de160a",
+   "licence": "dmserifdisplay-OFL.txt"
+  },
+  {
+   "family": "Space Grotesk",
+   "file": "space-grotesk-normal-300-700.woff2",
+   "style": "normal",
+   "weight": "300 700",
+   "source": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2",
+   "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d",
+   "licence": "spacegrotesk-OFL.txt"
+  },
+  {
+   "family": "Inter",
+   "file": "inter-normal-100-900.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+   "licence": "inter-OFL.txt"
+  },
+  {
+   "family": "EB Garamond",
+   "file": "eb-garamond-italic-400-800.woff2",
+   "style": "italic",
+   "weight": "400 800",
+   "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGWmQSNjdsmc35JDF1K5GRweDs1Zw.woff2",
+   "sha256": "c664773f7e1d42d36326aa457becf7674236168c74cf7d74e87e5778ef7640f9",
+   "licence": "ebgaramond-OFL.txt"
+  },
+  {
+   "family": "EB Garamond",
+   "file": "eb-garamond-normal-400-800.woff2",
+   "style": "normal",
+   "weight": "400 800",
+   "source": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGUmQSNjdsmc35JDF1K5GR1SDk.woff2",
+   "sha256": "88603384163d301aebd5bd769832a8bfe3c9004ec24178417b9817f0ad32c63b",
+   "licence": "ebgaramond-OFL.txt"
+  },
+  {
+   "family": "Lato",
+   "file": "lato-italic-400.woff2",
+   "style": "italic",
+   "weight": "400",
+   "source": "https://fonts.gstatic.com/s/lato/v25/S6u8w4BMUTPHjxsAXC-q.woff2",
+   "sha256": "bca1d88ada544d9c80872d4da27133fab6d347361fa26e932b47ec9559088fd0",
+   "licence": "lato-OFL.txt"
+  },
+  {
+   "family": "Lato",
+   "file": "lato-italic-700.woff2",
+   "style": "italic",
+   "weight": "700",
+   "source": "https://fonts.gstatic.com/s/lato/v25/S6u_w4BMUTPHjxsI5wq_Gwft.woff2",
+   "sha256": "6c84348296ebe2e2a0830c3962eb02156419d9bc76371c2eadaf7329d827d550",
+   "licence": "lato-OFL.txt"
+  },
+  {
+   "family": "Lato",
+   "file": "lato-normal-400.woff2",
+   "style": "normal",
+   "weight": "400",
+   "source": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+   "sha256": "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537",
+   "licence": "lato-OFL.txt"
+  },
+  {
+   "family": "Lato",
+   "file": "lato-normal-700.woff2",
+   "style": "normal",
+   "weight": "700",
+   "source": "https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPGQ.woff2",
+   "sha256": "c447dd7677b419db7b21dbdfc6277c7816a913ffda76fd2e52702df538de0e49",
+   "licence": "lato-OFL.txt"
+  },
+  {
+   "family": "Noto Serif Display",
+   "file": "noto-serif-display-normal-100-900-wdth.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "source": "https://fonts.gstatic.com/s/notoserifdisplay/v29/buErppa9f8_vkXaZLAgP0G5Wi6QmA1Qwda5M.woff2",
+   "sha256": "5d546c5fdaef9f032d5f5f5c6550ece4ee9e3ff5c1a30057fc60ec6e9b1da3b5",
+   "stretch": "62.5% 100%",
+   "licence": "notoserifdisplay-OFL.txt"
+  },
+  {
+   "family": "Comic Neue",
+   "file": "comic-neue-italic-400.woff2",
+   "style": "italic",
+   "weight": "400",
+   "licence": "comicneue-OFL.txt",
+   "source": "https://fonts.gstatic.com/s/comicneue/v9/4UaFrEJDsxBrF37olUeD96_Z5btx.woff2",
+   "sha256": "5d9b0135e0088ef23caea9f0d33d2364492b469d470957d43d5ce6d205b99120"
+  },
+  {
+   "family": "Comic Neue",
+   "file": "comic-neue-italic-700.woff2",
+   "style": "italic",
+   "weight": "700",
+   "licence": "comicneue-OFL.txt",
+   "source": "https://fonts.gstatic.com/s/comicneue/v9/4UaarEJDsxBrF37olUeD96_RXp5kLCND.woff2",
+   "sha256": "ee8888e80e0763f8d5646e0a9cf01768bce3443a9edcde52e205fc105cac4d3f"
+  },
+  {
+   "family": "Comic Neue",
+   "file": "comic-neue-normal-400.woff2",
+   "style": "normal",
+   "weight": "400",
+   "licence": "comicneue-OFL.txt",
+   "source": "https://fonts.gstatic.com/s/comicneue/v9/4UaHrEJDsxBrF37olUeD96rp5w.woff2",
+   "sha256": "b7753f30f8bd4925cf48a2ffe936c52ff1f16fe441f8c0245acf046296ac590f"
+  },
+  {
+   "family": "Comic Neue",
+   "file": "comic-neue-normal-700.woff2",
+   "style": "normal",
+   "weight": "700",
+   "licence": "comicneue-OFL.txt",
+   "source": "https://fonts.gstatic.com/s/comicneue/v9/4UaErEJDsxBrF37olUeD_xHM8pxULg.woff2",
+   "sha256": "13e9f12e3a0239dcf740e1c7ff37be1cce9b87ead0ad9bce838da1202ac9f91c"
+  },
+  {
+   "family": "Bangers",
+   "file": "bangers-normal-400.woff2",
+   "style": "normal",
+   "weight": "100 900",
+   "licence": "bangers-OFL.txt",
+   "source": "https://fonts.gstatic.com/s/bangers/v25/FeVQS0BTqb0h60ACH55Q2A.woff2",
+   "sha256": "04f54ff42ea2b8fc50b4259c29c60b1e05e606b769c2fb541c98624346c9767c"
+  },
+  {
+   "family": "Purisa",
+   "file": "purisa-normal-400.woff",
+   "style": "normal",
+   "weight": "400",
+   "licence": "purisa-GPL.txt",
+   "source": "https://github.com/tlwg/fonts-tlwg/releases/download/v0.7.4/woff-tlwg-0.7.4.zip (Purisa.woff)",
+   "sha256": "f0393fdcc39ef3f8e999a15ebd803d433a69f83007e8a8acf6195f39c313f42f",
+   "manual": true
+  },
+  {
+   "family": "Purisa",
+   "file": "purisa-oblique-400.woff",
+   "style": "oblique",
+   "weight": "400",
+   "licence": "purisa-GPL.txt",
+   "source": "https://github.com/tlwg/fonts-tlwg/releases/download/v0.7.4/woff-tlwg-0.7.4.zip (Purisa-Oblique.woff)",
+   "sha256": "9a3cf94a413f1f273edd4024103d33d9eeabb443f008aa1e0d231c409c72a570",
+   "manual": true
+  },
+  {
+   "family": "Purisa",
+   "file": "purisa-normal-700.woff",
+   "style": "normal",
+   "weight": "700",
+   "licence": "purisa-GPL.txt",
+   "source": "https://github.com/tlwg/fonts-tlwg/releases/download/v0.7.4/woff-tlwg-0.7.4.zip (Purisa-Bold.woff)",
+   "sha256": "4769f403ee957c7334367a49641016476839b938a962b53961cda279f9464be0",
+   "manual": true
+  },
+  {
+   "family": "Purisa",
+   "file": "purisa-oblique-700.woff",
+   "style": "oblique",
+   "weight": "700",
+   "licence": "purisa-GPL.txt",
+   "source": "https://github.com/tlwg/fonts-tlwg/releases/download/v0.7.4/woff-tlwg-0.7.4.zip (Purisa-BoldOblique.woff)",
+   "sha256": "f9426bcd799963e14fa7d3eb071b1e8872292ce4678d6b078bd900dd29afce4b",
+   "manual": true
+  },
+  {
+   "family": "Z003",
+   "file": "z003-italic-500.otf",
+   "style": "italic",
+   "weight": "100 900",
+   "licence": "z003-AGPL.txt",
+   "source": "https://github.com/ArtifexSoftware/urw-base35-fonts (Z003-MediumItalic.otf)",
+   "sha256": "a04947e59fc9339ea3c4b34c31fd46764f22af7512afc2c074ce190e79ed7a09",
+   "manual": true
+  }
+ ],
+ "aliases": [
+  {
+   "family": "Noto Serif Display",
+   "alias": "Noto Serif Display ExtraCondensed Black",
+   "weight": "900",
+   "stretch": "62.5%"
+  }
+ ]
+}

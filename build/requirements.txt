@@ -1,0 +1,4 @@
+# Only the tests and build/run_convert.py need these. The app itself has no dependencies.
+# One-time setup:  pip install -r build/requirements.txt   then   playwright install chromium
+playwright
+pillow

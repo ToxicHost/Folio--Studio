@@ -1,0 +1,18 @@
+# Same line endings on every OS, so build/build.py produces an identical
+# dist/Folio_Studio.html whether it runs on Windows, macOS or Linux.
+* text=auto eol=lf
+
+# The built single file is generated from src/. Keep it out of diffs and language stats.
+dist/Folio_Studio.html -diff linguist-generated=true
+
+# Never touch binaries.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

@@ -1,0 +1,50 @@
+<header id="topbar">
+  <button class="brand" id="brandBtn" title="Start screen"><b>Folio</b><span>page studio</span></button>
+  <button class="tbtn menu" id="projectBtn" title="Projects"><span class="lbl" id="projectName">Project</span><svg viewBox="0 0 20 20"><path d="M6 8l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  <div class="sep"></div>
+  <div role="toolbar" aria-label="Tools" id="tools"></div>
+  <div class="sep"></div>
+  <button class="tbtn" id="undoBtn" title="Undo (Ctrl+Z)"></button>
+  <button class="tbtn" id="redoBtn" title="Redo (Ctrl+Shift+Z)"></button>
+  <div class="spacer"></div>
+  <span id="saveState"></span>
+  <button class="tbtn" id="previewBtn" aria-pressed="false" title="Preview as exported (P)"></button>
+  <button class="tbtn" id="themeBtn" title="Themes and colours (Design tab)"></button>
+  <button class="tbtn" id="fontsBtn" title="Fonts">Fonts <span class="dot hidden" id="fontDot"></span></button>
+  <button class="tbtn" id="helpBtn" title="Keyboard shortcuts (?)"></button>
+  <button class="tbtn primary" id="exportBtn">Export</button>
+</header>
+<div id="app">
+  <aside id="left">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tabDesign" aria-selected="false">Design</button>
+      <button role="tab" id="tabPages" aria-selected="true">Pages</button>
+      <button role="tab" id="tabInsert" aria-selected="false">Insert</button>
+      <button role="tab" id="tabImages" aria-selected="false">Images</button>
+      <button role="tab" id="tabLayers" aria-selected="false">Layers</button>
+    </div>
+    <div class="panel hidden" id="designPanel"></div>
+    <div class="panel" id="pagesPanel"><div id="pagesList"></div><button class="btn addPage" id="addPageBtn"></button></div>
+    <div class="panel hidden" id="insertPanel"></div>
+    <div class="panel hidden" id="imagesPanel"></div>
+    <div class="panel hidden" id="layersPanel"><div id="layersList"></div></div>
+  </aside>
+  <main id="board">
+    <div id="scroller"><div id="canvasWrap"><svg id="mate" class="hidden" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg><svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg><svg id="overlay" xmlns="http://www.w3.org/2000/svg"></svg></div></div>
+    <div id="rulerTop" class="ruler top hidden" title="Drag down onto the page to pull out a guide"></div>
+    <div id="rulerLeft" class="ruler left hidden" title="Drag right onto the page to pull out a guide"></div>
+    <button id="rulerCorner" class="rulerCorner hidden" title="Change the units on the rulers" aria-label="Change the units on the rulers"></button>
+    <div id="hint" class="hidden"></div>
+    <div id="emptyHint" class="hidden"></div>
+    <div id="fontWarn"></div>
+    <div id="zoomBar"></div>
+  </main>
+  <aside id="right"><div class="panel" id="inspector"></div></aside>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<svg id="measure" xmlns="http://www.w3.org/2000/svg"></svg>
+<input type="file" id="fileImage" accept="image/*,.svg" hidden>
+<input type="file" id="fileFont" accept=".ttf,.otf,.woff,.woff2,font/*" multiple hidden>
+<input type="file" id="fileProject" accept=".json,application/json" hidden>
+<input type="file" id="fileTheme" accept=".json,application/json" hidden>
